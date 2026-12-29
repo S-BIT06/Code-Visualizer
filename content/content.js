@@ -117,7 +117,7 @@ class LeetCodeVisualizer {
     document.getElementById('lcv-reset-btn').addEventListener('click', () => this.handleReset());
     document.getElementById('lcv-slider').addEventListener('input', (e) => {
       this.pause();
-      this.stepIndex = parseInt(e.target.value, 10);
+      this.stepIndex = Number.parseInt(e.target.value, 10);
       this.renderCurrentStep();
     });
   }
