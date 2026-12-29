@@ -331,7 +331,7 @@
     btn.addEventListener('click', () => {
       document.querySelectorAll('.speed-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      state.speedMs = parseInt(btn.dataset.speed, 10);
+      state.speedMs = Number.parseInt(btn.dataset.speed, 10);
       if (state.playTimer){ playFromStart(); } // restart the interval at the new speed, from the top
     });
   });
